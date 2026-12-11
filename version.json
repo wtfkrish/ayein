@@ -1,6 +1,7 @@
 {
-  "versionCode": 99,
-  "versionName": "1.44.14",
-  "notes": "new provider added",
-  "minVersionCode": 0
+    "apkUrl":  "https://github.com/wtfkrish/ayein/releases/download/v1.44.14/NOIR.apk",
+    "versionCode":  99,
+    "versionName":  "1.44.14",
+    "minVersionCode":  0,
+    "notes":  "Playback and provider fixes."
 }
