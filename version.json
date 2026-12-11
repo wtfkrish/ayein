@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/wtfkrish/ayein/releases/download/v1.44.14/NOIR.apk",
-    "versionCode":  99,
-    "versionName":  "1.44.14",
+    "apkUrl":  "https://github.com/wtfkrish/ayein/releases/download/v1.45.0/NOIR.apk",
+    "versionCode":  100,
+    "versionName":  "1.45.0",
     "minVersionCode":  0,
-    "notes":  "Playback and provider fixes."
+    "notes":  "Fresh signed build with install fixes."
 }
