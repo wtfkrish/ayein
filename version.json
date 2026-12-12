@@ -2,8 +2,8 @@
     "size":  26754867,
     "minVersionCode":  0,
     "apkUrl":  "https://ieueururhhej.my.id/vgx-native/apk",
-    "versionName":  "1.46.1",
-    "sha256":  "41bf21f6238e76b2ec67755761056473868157e9c01e990b18a5cc0d71fbd3b5",
-    "versionCode":  103,
-    "notes":  "Updates now come straight from VGX. Release calendar, new-episode alerts, and Continue Watching sorted by real TMDB data."
+    "versionName":  "1.46.2",
+    "sha256":  "568590805dfdc15e20498669a6f950dbdd3f1ae34f53275f919e31080f2c3410",
+    "versionCode":  104,
+    "notes":  "Hero artwork fixed: official title logos load even when your network drops TMDB, and titles without clean art no longer show their name in plain text."
 }
