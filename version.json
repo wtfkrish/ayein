@@ -2,8 +2,8 @@
     "size":  26754867,
     "minVersionCode":  0,
     "apkUrl":  "https://ieueururhhej.my.id/vgx-native/apk",
-    "versionName":  "1.46.2",
-    "sha256":  "568590805dfdc15e20498669a6f950dbdd3f1ae34f53275f919e31080f2c3410",
-    "versionCode":  104,
-    "notes":  "Hero artwork fixed: official title logos load even when your network drops TMDB, and titles without clean art no longer show their name in plain text."
+    "versionName":  "1.46.3",
+    "sha256":  "61427616eb5f180965afc42f32a0bb28e53d85907c01bc16e9225f39f7fdb5b6",
+    "versionCode":  105,
+    "notes":  "Updates install themselves now: new builds download quietly in the background and a notification takes you straight to install."
 }
